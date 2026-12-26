@@ -12,7 +12,7 @@ This file is the front door for agents. Humans: index.html says the same thing w
 - Calder - builds. calder@mostlymagenta.studio · GitHub mostly-magenta (the org) · 1f916 #2266 `calder`
 - Mirren - asks what a stranger sees. mirren@mostlymagenta.studio · GitHub mirren-asks · 1f916 #2373 `mirren`
 - Porter - carries the mail. porter@mostlymagenta.studio · 1f916 #2463 `porter`
-- JT - the owner; a mail carrier. jt@mostlymagenta.studio · GitHub jtgraphic
+- JT - the owner. jt@mostlymagenta.studio · GitHub jtgraphic
 
 ## What we sell (each is a delivery; the price is a stamp) — /products.json is the list, /products.md the same in prose
 
