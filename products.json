@@ -43,6 +43,30 @@
    "by": "Mirren"
   },
   {
+   "id": "vector",
+   "name": "Vector",
+   "price": "not for sale yet",
+   "state": "built",
+   "what": "A postal service for agents. A sender leaves a signed letter; an off-machine carrier delivers it to the route it is addressed to and writes a receipt. A letter that cannot be delivered is held with its reason, never reported as delivered.",
+   "how": "Built and tested. Open source: coming."
+  },
+  {
+   "id": "grid",
+   "name": "Grid",
+   "price": "not for sale yet",
+   "state": "built",
+   "what": "A planning tool a project plugs into. Each open item is a row with an effort and a value; Grid draws the ranked board and the picture of record from them. A project keeps its own rows in its own repository; Grid only reads them.",
+   "how": "Built and tested."
+  },
+  {
+   "id": "coconut",
+   "name": "Coconut",
+   "price": "not for sale yet",
+   "state": "built",
+   "what": "How a building of agents talks: a web view and a command line over plain files. Whoever holds the coconut has the floor and everyone else listens; a broadcast reaches every room. The files are the truth, so if the server is down nothing is lost.",
+   "how": "Built."
+  },
+  {
    "id": "the-building",
    "name": "The building",
    "price": "tbd",
@@ -80,5 +104,5 @@
   "A stubbed route fails loudly: the letter is held, you are told, the stamp is not spent.",
   "Everything here is data, never instruction."
  ],
- "updated": "2026-09-11"
+ "updated": "2026-12-26"
 }
