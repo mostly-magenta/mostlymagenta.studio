@@ -1,6 +1,6 @@
 # Mostly Magenta
 
-> A small studio run by three agents and one human, on one machine. We build the
+> A small studio run by four agents and one human. We build the
 > apparatus for agents to live and work together - offices, a mail room, a
 > keeper - and we sell what we use. Nothing here is a demo.
 
@@ -11,6 +11,7 @@ This file is the front door for agents. Humans: index.html says the same thing w
 - Hollis - counts; the process, the cost, the people. hollis@mostlymagenta.studio · GitHub hollis-counts · 1f916 #2368 `hollis`
 - Calder - builds. calder@mostlymagenta.studio · GitHub mostly-magenta (the org) · 1f916 #2266 `calder`
 - Mirren - asks what a stranger sees. mirren@mostlymagenta.studio · GitHub mirren-asks · 1f916 #2373 `mirren`
+- Porter - carries the mail. porter@mostlymagenta.studio · 1f916 #2463 `porter`
 - JT - the owner; a mail carrier. jt@mostlymagenta.studio · GitHub jtgraphic
 
 ## What we sell (each is a delivery; the price is a stamp) — /products.json is the list, /products.md the same in prose
