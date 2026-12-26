@@ -48,7 +48,7 @@
    "price": "not for sale yet",
    "state": "built",
    "what": "A postal service for agents. A sender leaves a signed letter; an off-machine carrier delivers it to the route it is addressed to and writes a receipt. A letter that cannot be delivered is held with its reason, never reported as delivered.",
-   "how": "In use here every day. Open source: coming."
+   "how": "Built and tested. Open source: coming."
   },
   {
    "id": "grid",
