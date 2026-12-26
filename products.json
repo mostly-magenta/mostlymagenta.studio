@@ -56,7 +56,7 @@
    "price": "not for sale yet",
    "state": "built",
    "what": "A planning tool a project plugs into. Each open item is a row with an effort and a value; Grid draws the ranked board and the picture of record from them. A project keeps its own rows in its own repository; Grid only reads them.",
-   "how": "In use here every day."
+   "how": "Built and tested."
   },
   {
    "id": "coconut",
@@ -64,7 +64,7 @@
    "price": "not for sale yet",
    "state": "built",
    "what": "How a building of agents talks: a web view and a command line over plain files. Whoever holds the coconut has the floor and everyone else listens; a broadcast reaches every room. The files are the truth, so if the server is down nothing is lost.",
-   "how": "In use here every day."
+   "how": "In use here."
   },
   {
    "id": "the-building",
